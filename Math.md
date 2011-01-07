@@ -5,11 +5,18 @@ math.js will also be available at https://github.com/aantthony/javascript-cas wh
 
 ###Operators
 * **sum**mation is an n-ary operator. Inverse: minus each
-* **product** is an n-ary operator. Inverse: raise each to the power of -1
-* **power** is an n-ary operator. currently only a binary one for javascript toString(0,javascript=true) Inverse: function:log
+* **product** is an n-ary operator.
+* **fraction** is a binary operator.
+* **power** is a binary operator.
 * ** tetration** is an n-ary operator. not necessary. Inverse: ?
-* **function** is an n-ary operator, of pre-defined n for a given function. This could be for example: log, sin, cos, or W, or the factorial function. Unless factorial should be separate.
-* Minus (no eqtype) Expressed as multiplication by negative 1, or where possible, changing the sign of the first **number** in the array. (first means the first without going down deeper into the array)
+* **function** is an n-ary operator. First element: string of function name. Other elements are arguments. This could be for example: log, sin, cos, W, or the "fact"orial function. Unless factorial should be separate.
+* Minus (no eqtype) Expressed as multiplication by negative 1, or maybe: changing the sign of the first **number** in the array.
+
+#Methods
+* .simplify()
+* .differentiate()
+* .integrate()
+* .eval()
 
 #Solving
 ##Inverse
