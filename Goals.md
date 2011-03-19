@@ -15,6 +15,7 @@ Desirable (but depends on how difficult it would be to code):
 
 + Fourier transform: Integrals such as \(\int f(x).e^{-2πik}.dx\)
 + Drawing linear, and non-linear asymptotes.
+
 Less important:
 
 + Infinite Summation
